@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Media & Entertainment Jobs | JobVista</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #0f172a;
+            margin: 0;
+            padding: 0;
+            color: #e5e7eb;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ec4899, #f97316);
+            color: white;
+            padding: 26px;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .job-card {
+            background: #020617;
+            padding: 22px;
+            margin-bottom: 22px;
+            border-radius: 18px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+            transition: all 0.35s ease;
+            border-left: 6px solid #f97316;
+        }
+
+        .job-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 40px rgba(0,0,0,0.8);
+        }
+
+        .job-header {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .icon-box {
+            width: 58px;
+            height: 58px;
+            background: linear-gradient(135deg, #ec4899, #f97316);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            border-radius: 18px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+        }
+
+        .job-card h3 {
+            margin: 0;
+            color: #f97316;
+        }
+
+        .job-card p {
+            margin: 7px 0;
+            font-size: 14px;
+            color: #cbd5f5;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 10px 26px;
+            background: linear-gradient(90deg, #ec4899, #f97316);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.4px;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #db2777, #ea580c);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Media & Entertainment Jobs</h1>
+    <p>Create • Edit • Influence • Inspire</p>
+</header>
+
+<div class="container">
+
+    <!-- Content Creator -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>Content Creator</h3>
+        </div>
+        <p><strong>Company:</strong> CreatorHub</p>
+        <p><strong>Platform:</strong> YouTube / Instagram</p>
+        <p><strong>Experience:</strong> Fresher / Experienced</p>
+        <a href="{{ url_for('content_creator') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Video Editor -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-film"></i></div>
+            <h3>Video Editor</h3>
+        </div>
+        <p><strong>Company:</strong> Motion Studios</p>
+        <p><strong>Location:</strong> Remote</p>
+        <p><strong>Experience:</strong> 1–4 Years</p>
+        <a href="{{ url_for('video_editor') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Social Media Influencer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-hashtag"></i></div>
+            <h3>Social Media Influencer</h3>
+        </div>
+        <p><strong>Brand:</strong> Trendify</p>
+        <p><strong>Platform:</strong> Instagram / TikTok</p>
+        <p><strong>Followers:</strong> 50K+</p>
+        <a href="{{ url_for('social_influencer') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Photographer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-camera-retro"></i></div>
+            <h3>Photographer</h3>
+        </div>
+        <p><strong>Company:</strong> FrameWorks</p>
+        <p><strong>Location:</strong> Chennai</p>
+        <p><strong>Experience:</strong> 1–3 Years</p>
+        <a href="{{ url_for('photographer') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Animator -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>Animator</h3>
+        </div>
+        <p><strong>Studio:</strong> PixelMotion</p>
+        <p><strong>Location:</strong> Remote</p>
+        <p><strong>Experience:</strong> 2–5 Years</p>
+        <a href="{{ url_for('animation') }}" class="btn">View Details</a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Users | Admin</title>
+<style>
+body{font-family:Arial;background:#f4f6f9}
+table{width:90%;margin:40px auto;border-collapse:collapse;background:white}
+th,td{padding:12px;border-bottom:1px solid #ddd;text-align:left}
+th{background:#0d6efd;color:white}
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center">Registered Users</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+</tr>
+
+{% for u in users %}
+<tr>
+<td>{{ u.id }}</td>
+<td>{{ u.name }}</td>
+<td>{{ u.email }}</td>
+<td>{{ u.role }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

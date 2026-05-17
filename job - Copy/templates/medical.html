@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Medical Services | Job Details</title>
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:linear-gradient(135deg,#0b5ed7,#1e88e5);
+}
+
+.container{
+    width:80%;
+    margin:40px auto;
+    background:#ffffff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1{ color:#0b5ed7; }
+h3{ margin-top:25px; color:#333; }
+
+ul{ padding-left:20px; }
+
+.badge{
+    display:inline-block;
+    background:#e7f1ff;
+    color:#0b5ed7;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:15px;
+}
+
+/* Button group */
+.btn-group{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+/* Common button */
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 36px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    border-radius:50px;
+    color:#fff;
+    transition:all 0.3s ease;
+}
+
+/* Apply Job */
+.apply-btn{
+    background:linear-gradient(135deg,#0b5ed7,#198754);
+}
+.apply-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+
+/* Back to Jobs */
+.back-btn{
+    background:linear-gradient(135deg,#6c757d,#343a40);
+}
+.back-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Medical Services</h1>
+</header>
+
+<div class="container">
+
+<h2>Medical Services</h2>
+
+<div class="section">
+    <p><strong>Hospital / Organization:</strong> LifeCare Medical Center</p>
+    <p><strong>Location:</strong> Chennai</p>
+    <p><strong>Experience:</strong> 0 – 5 Years</p>
+    <p><strong>Employment Type:</strong> Full-Time</p>
+</div>
+
+<div class="section">
+<h3>Job Overview</h3>
+<p>
+We are looking for dedicated professionals to support medical services,
+patient care, and healthcare operations in a reputed medical institution.
+</p>
+</div>
+
+<div class="section">
+<h3>Roles & Responsibilities</h3>
+<ul>
+<li>Assist doctors and medical staff in daily operations</li>
+<li>Provide quality patient care and support</li>
+<li>Maintain medical records and documentation</li>
+<li>Ensure hygiene and safety standards</li>
+<li>Coordinate with healthcare teams</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Skills Required</h3>
+<ul>
+<li>Basic medical knowledge</li>
+<li>Patient care and communication skills</li>
+<li>Attention to detail</li>
+<li>Teamwork and empathy</li>
+<li>Ability to work under pressure</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Educational Qualification</h3>
+<p>Diploma / Degree in Nursing, Paramedical, or related Medical fields</p>
+</div>
+
+<div class="section">
+<h3>Benefits</h3>
+<ul>
+<li>Health insurance</li>
+<li>Stable career growth</li>
+<li>Supportive work environment</li>
+<li>Attractive salary package</li>
+</ul>
+</div>
+
+<a href="{{ url_for('apply_job') }}" class="btn">Apply Now</a>
+<a href="software-jobs.html" class="btn">Back to Jobs</a>
+</div>
+
+</body>
+</html>

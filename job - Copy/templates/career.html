@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareerBoost - Professional Growth Tips</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* HEADER */
+header {
+    background: #ffffff;
+    padding: 15px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo h1 {
+    margin: 0;
+    color: #2c3e50;
+}
+
+.logo p {
+    margin: 0;
+    font-size: 14px;
+    color: #777;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #3498db;
+}
+
+.search-box input {
+    padding: 6px;
+}
+
+.search-box button {
+    padding: 6px 10px;
+    border: none;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg,#3498db,#2c3e50);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    margin-bottom: 15px;
+}
+
+.cta-btn {
+    padding: 10px 25px;
+    border: none;
+    background: white;
+    color: #3498db;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 0;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+/* ARTICLE & TIP CARDS */
+.article-card,
+.tip-item,
+.category-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.article-card i,
+.tip-item i {
+    color: #3498db;
+    margin-right: 8px;
+}
+
+/* CATEGORY GRID */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.category-card i {
+    font-size: 30px;
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+.category-card a {
+    text-decoration: none;
+    color: #3498db;
+    font-weight: bold;
+}
+
+/* NEWSLETTER */
+.newsletter {
+    background: #ecf0f1;
+    text-align: center;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 250px;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    border: none;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    margin-bottom: 20px;
+}
+
+.footer-section a {
+    color: white;
+    text-decoration: none;
+}
+
+.social-icons i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container header-flex">
+    <div class="logo">
+        <h1><i class="fas fa-briefcase"></i> CareerBoost</h1>
+        <p>Elevate your professional journey</p>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#articles"><i class="fas fa-newspaper"></i> Articles</a></li>
+            <li><a href="#categories"><i class="fas fa-th-large"></i> Categories</a></li>
+            <li><a href="#resources"><i class="fas fa-book"></i> Resources</a></li>
+            <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+        </ul>
+    </nav>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search career tips...">
+        <button><i class="fas fa-search"></i></button>
+    </div>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+    <h1><i class="fas fa-rocket"></i> Unlock Your Career Potential</h1>
+    <p>Expert advice to help you navigate your professional path and achieve success</p>
+    <button class="cta-btn"><i class="fas fa-arrow-right"></i> Explore Tips</button>
+</div>
+</section>
+
+<section id="articles">
+<div class="container">
+    <h2><i class="fas fa-star"></i> Featured Career Articles</h2>
+    <div id="articlesGrid"></div>
+</div>
+</section>
+
+<section id="categories">
+<div class="container">
+    <h2><i class="fas fa-folder-open">
+    </i> Browse Tips by Category</h2>
+    <div class="categories-grid">
+        <div class="category-card">
+             <a href="{{ url_for('interview_prep1') }}" class="btn add-btn">
+            <i class="fas fa-user-tie"></i>
+            <h3>Interview Prep</h3>
+            <p>Master the art of interviewing</p>
+             </a>
+        </div>
+
+        <div class="category-card">
+            <a href="{{ url_for('resume_writing') }}" class="btn add-btn">
+            <i class="fas fa-file-alt"></i>
+            <h3>Resume Writing</h3>
+            <p>Craft the perfect resume</p>
+            </a>
+        </div>
+
+        <div class="category-card">
+            <a href="{{ url_for('networking') }}" class="btn add-btn">
+            <i class="fas fa-network-wired"></i>
+            <h3>Networking</h3>
+            <p>Build valuable connections</p>
+            </a>
+        </div>
+
+        <div class="category-card">
+            <i class="fas fa-chart-line"></i>
+            <a href="{{ url_for('career_growth') }}" class="btn add-btn">
+            <h3>Career Growth</h3>
+            <p>Advance in your profession</p>
+            </a>
+        </div>
+
+        <div class="category-card">
+            <a href="{{ url_for('work') }}" class="btn add-btn">
+            <i class="fas fa-balance-scale"></i>
+            <h3>Work-Life Balance</h3>
+            <p>Maintain healthy boundaries</p>
+            </a>
+        </div>
+
+        <div class="category-card">
+            <i class="fas fa-comments"></i>
+            <a href="{{ url_for('communication1') }}" class="btn add-btn">
+            <h3>Communication</h3>
+            <p>Improve workplace interactions</p>
+            </a>
+        </div>
+    </div>
+</div>
+</section>
+
+<section class="newsletter">
+<div class="container">
+    <h2><i class="fas fa-envelope"></i> Get Weekly Career Tips</h2>
+    <p>Subscribe to our newsletter for the latest professional advice delivered to your inbox</p>
+    <input type="email" placeholder="Your email address">
+    <button>Subscribe</button>
+</div>
+</section>
+
+<section id="resources">
+<div class="container">
+    <h2><i class="fas fa-fire"></i> Most Popular Career Tips</h2>
+    <div id="tipsList"></div>
+</div>
+</section>
+
+<footer>
+<div class="container footer-content">
+    <div class="footer-section">
+        <h3><i class="fas fa-briefcase"></i> CareerBoost</h3>
+        <p>Helping professionals achieve their career goals since 2023.</p>
+    </div>
+
+    <div class="footer-section">
+        <h4>Quick Links</h4>
+        <p><a href="#">Home</a></p>
+        <p><a href="#articles">Articles</a></p>
+        <p><a href="#categories">Categories</a></p>
+        <p><a href="#resources">Resources</a></p>
+    </div>
+
+    <div class="footer-section">
+        <h4>Connect</h4>
+        <div class="social-icons">
+            <i class="fab fa-linkedin"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+    </div>
+</div>
+
+<div class="copyright">
+    © 2023 CareerBoost. All rights reserved.
+</div>
+</footer>
+
+<script>
+    function toggleAnswer(id) {
+    const answer = document.getElementById(id);
+
+    if (answer.style.display === "none" || answer.style.display === "") {
+        answer.style.display = "block";
+    } else {
+        answer.style.display = "none";
+    }
+}
+
+const articles = [
+{
+      title: "10 Common Interview Mistakes", 
+        excerpt: "Avoid these common interview mistakes.",
+        link: "/interview_mistackes"
+    },
+{ 
+     title: "Perfect Resume Guide", 
+     excerpt: "How to tailor your resume.",
+      link: "/perfect_resume"
+     },
+{ 
+    title: "How to Build Confidence Before Interviews", 
+    excerpt: "Practical steps to stay calm and confident.",
+    link: "/build_confident"
+ },
+{ 
+    title: "Top 5 Skills Employers Look For",
+    excerpt: "Learn what recruiters value most.",
+    link: "/skill"
+ },
+
+{ 
+    title: "Remote Job Interview Tips", 
+    excerpt: "Ace your virtual interviews easily.",
+    link: "/remote"
+ }
+];
+
+const popularTips = [
+{ 
+    title: "STAR Interview Technique",
+    excerpt: "Structure your answers properly.",
+    link: "/interview_prep"
+ },
+ { 
+    title: "How to Ask for a Raise",
+    excerpt: "Salary negotiation tips.",
+    link: "/raises"
+ },
+
+{ 
+    title: "Time Management for Professionals", 
+    excerpt: "Boost productivity at work.",
+    link:"/time_management"
+ },
+
+{
+     title: "Improving Workplace Communication", 
+     excerpt: "Build strong professional relationships.",
+     link:"/communication"
+}
+];
+
+function displayArticles() {
+    const grid = document.getElementById('articlesGrid');
+    articles.forEach(article => {
+        const div = document.createElement('div');
+        div.className = "article-card";
+        div.style.cursor = "pointer";
+
+        div.innerHTML = `
+            <h3><i class="fas fa-briefcase"></i> ${article.title}</h3>
+            <p>${article.excerpt}</p>
+            <a href="${article.link}" style="color:#3498db;font-weight:bold;">
+                Read More <i class="fas fa-arrow-right"></i>
+            </a>
+        `;
+
+        div.onclick = function(){
+            window.location.href = article.link;
+        }
+
+        grid.appendChild(div);
+    });
+}
+function displayPopularTips() {
+    const list = document.getElementById('tipsList');
+
+    popularTips.forEach((tip, index) => {
+        const div = document.createElement('div');
+        div.className = "tip-item";
+        div.style.cursor = "pointer";
+
+        div.innerHTML = `
+            <h3><i class="fas fa-lightbulb"></i> ${index+1}. ${tip.title}</h3>
+            <p>${tip.excerpt}</p>
+        `;
+
+        div.onclick = function(){
+            if(tip.link){
+                window.location.href = tip.link;
+            }
+        }
+
+        list.appendChild(div);
+    });
+}
+
+/* Make Category Cards Clickable */
+document.addEventListener("DOMContentLoaded", function() {
+
+    displayArticles();
+    displayPopularTips();
+
+    const categories = document.querySelectorAll(".category-card");
+    categories.forEach(card => {
+    card.style.cursor = "pointer";
+    card.onclick = function() {
+        const page = card.getAttribute("data-link");
+        if (page) {
+            window.location.href = page; // navigate to the page
+        }
+    };
+});
+    
+
+    /* Subscribe Button Popup */
+    const subscribeBtn = document.querySelector(".newsletter button");
+    const emailInput = document.querySelector(".newsletter input");
+
+    subscribeBtn.addEventListener("click", function(){
+        if(emailInput.value === ""){
+            alert("Please enter your email address.");
+        } else {
+            alert("Thank you for subscribing! 🎉 You will receive weekly career tips.");
+            emailInput.value = "";
+        }
+    });
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Python Developer | JobVista</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:linear-gradient(135deg,#0b5ed7,#1e88e5);
+    margin:0;
+}
+.container{
+    width:75%;
+    margin:30px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+/* Headings */
+h1{ color:#0b5ed7; }
+h2{ color:#0b5ed7; }
+h3{ margin-top:25px; color:#0b5ed7; }
+
+/* List */
+ul{ padding-left:20px; }
+
+/* Badge */
+.badge{
+    display:inline-block;
+    background:#e7f1ff;
+    color:#0b5ed7;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:15px;
+}
+
+/* Button group */
+.btn-group{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+/* COMMON button */
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 36px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    border-radius:50px;
+    color:#fff;
+    transition:all 0.3s ease;
+}
+
+/* Apply Job */
+.apply-btn{
+    background:linear-gradient(135deg,#0b5ed7,#198754);
+}
+.apply-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+
+/* Back to Jobs – SAME STYLE but different gradient */
+.back-btn{
+    background:linear-gradient(135deg,#6c757d,#343a40);
+}
+.back-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Python Developer</h2>
+
+<div class="section">
+<p><b>Company:</b> DataTech Pvt Ltd</p>
+<p><b>Location:</b> Hyderabad / Remote</p>
+<p><b>Experience:</b> 0 – 3 Years</p>
+<p><b>Employment:</b> Full-Time</p>
+</div>
+
+<div class="section">
+<h3>Job Summary</h3>
+<p>
+We are looking for a passionate Python Developer to build scalable backend systems,
+automation tools, and data-driven applications that power modern digital solutions.
+</p>
+</div>
+
+<div class="section">
+<h3>Roles & Responsibilities</h3>
+<ul>
+<li>Develop and maintain backend applications using Python</li>
+<li>Build REST APIs using Django or Flask</li>
+<li>Handle data processing, validation, and integrations</li>
+<li>Optimize application performance and scalability</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Skills Required</h3>
+<ul>
+<li>Strong understanding of Python programming</li>
+<li>Experience with Django / Flask frameworks</li>
+<li>Working knowledge of SQL / NoSQL databases</li>
+<li>Basic Linux and server-side concepts</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Qualification</h3>
+<p>B.E / B.Tech / B.Sc in Computer Science or related discipline</p>
+</div>
+
+<div class="section">
+<h3>Why Join Us?</h3>
+<ul>
+<li>Hands-on experience with real-world projects</li>
+<li>Mentorship from senior developers</li>
+<li>Career growth in backend & full-stack development</li>
+</ul>
+</div>
+
+{% if job_data %}
+<div class="btn-group">
+
+    <a href="{{ url_for('apply_job', job_id=job_data['id']) }}" class="btn apply-btn">
+        <i class="fa-solid fa-paper-plane"></i> Apply Job
+    </a>
+
+    <a href="{{ url_for('python1') }}" class="btn back-btn">
+        <i class="fa-solid fa-arrow-left"></i> Back to Jobs
+    </a>
+
+</div>
+{% endif %}
+
+
+</div>
+
+</body>
+</html>

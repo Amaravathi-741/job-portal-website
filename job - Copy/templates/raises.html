@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Ask for a Raise</title>
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 40px 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 25px 20px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: default;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+    }
+
+    .card i {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #3498db;
+      transition: color 0.3s;
+    }
+
+    .card:hover i {
+      color: #2980b9;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* Tooltip */
+    .card .tooltip {
+      visibility: hidden;
+      background-color: #2c3e50;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 8px;
+      position: absolute;
+      z-index: 1;
+      bottom: 110%;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+      font-size: 0.85rem;
+      width: 200px;
+    }
+
+    .card:hover .tooltip {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .tooltip::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 6px;
+      border-style: solid;
+      border-color: #2c3e50 transparent transparent transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>How to Ask for a Raise</h1>
+
+  <div class="grid">
+    <div class="card">
+      <i class="fas fa-clipboard-list"></i>
+      <h3>Prepare Your Case</h3>
+      <p>Gather your achievements, metrics, and contributions to show your value.</p>
+      <span class="tooltip">Document your accomplishments and quantify your impact for maximum effect.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-calendar-check"></i>
+      <h3>Choose the Right Time</h3>
+      <p>Pick a moment after a successful project or performance review.</p>
+      <span class="tooltip">Timing can increase your chances—align your request with company cycles.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-comments"></i>
+      <h3>Communicate Clearly</h3>
+      <p>Express your request professionally, highlighting your value to the company.</p>
+      <span class="tooltip">Be polite, confident, and concise—avoid ultimatums or emotional appeals.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-handshake"></i>
+      <h3>Be Open to Discussion</h3>
+      <p>Listen to feedback, consider alternatives, and stay professional.</p>
+      <span class="tooltip">Negotiate benefits, bonuses, or flexible options if a raise isn’t immediate.</span>
+    </div>
+  </div>
+
+</body>
+</html>

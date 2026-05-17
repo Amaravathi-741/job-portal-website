@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Improving Workplace Communication</title>
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 40px 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 25px 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .card i {
+      font-size: 40px;
+      color: #3498db; /* professional blue icon */
+      margin-bottom: 15px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    .card:hover i {
+      color: #2980b9;
+      transform: scale(1.1);
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #555;
+    }
+
+    /* Tooltip */
+    .card .tooltip {
+      visibility: hidden;
+      background-color: rgba(0,0,0,0.8);
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 8px;
+      position: absolute;
+      z-index: 1;
+      bottom: 110%;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+      font-size: 0.85rem;
+      width: 200px;
+    }
+
+    .card:hover .tooltip {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .tooltip::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 6px;
+      border-style: solid;
+      border-color: rgba(0,0,0,0.8) transparent transparent transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Improving Workplace Communication</h1>
+
+  <div class="grid">
+    <div class="card">
+      <i class="fas fa-ear-listen"></i>
+      <h3>Practice Active Listening</h3>
+      <p>Focus fully on speakers, avoid interrupting, and acknowledge their points.</p>
+      <span class="tooltip">Active listening builds trust and reduces misunderstandings.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-comment-dots"></i>
+      <h3>Communicate Clearly</h3>
+      <p>Use concise, clear language and confirm understanding.</p>
+      <span class="tooltip">Avoid jargon and summarize key points for clarity.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-comment-medical"></i>
+      <h3>Give Constructive Feedback</h3>
+      <p>Provide feedback positively, focusing on improvement rather than blame.</p>
+      <span class="tooltip">Use specific examples and actionable advice for effectiveness.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-users"></i>
+      <h3>Engage in Team Meetings</h3>
+      <p>Participate actively, share ideas, and listen to colleagues' perspectives.</p>
+      <span class="tooltip">Effective meetings strengthen collaboration and transparency.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-eye"></i>
+      <h3>Mind Non-Verbal Cues</h3>
+      <p>Pay attention to body language, facial expressions, and tone of voice.</p>
+      <span class="tooltip">Non-verbal signals often convey more than words alone.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-handshake"></i>
+      <h3>Encourage Collaboration</h3>
+      <p>Promote teamwork and open communication across departments.</p>
+      <span class="tooltip">Collaboration improves productivity and employee satisfaction.</span>
+    </div>
+  </div>
+
+</body>
+</html>

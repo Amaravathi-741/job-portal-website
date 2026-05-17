@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Applications</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f4f6f9;
+}
+
+.container{
+    width:90%;
+    margin:40px auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+th, td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+}
+
+.status-pending{
+    color:#F39c12;
+    font-weight:bold;
+}
+
+.status-selected{
+    color:green;
+    font-weight:bold;
+}
+
+.status-rejected{
+    color:#E74C3C;
+    font-weight:bold;
+}
+
+.status-interview{
+    color:#3498db;
+    font-weight:bold;
+}
+
+.btn{
+    padding:6px 10px;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:14px;
+}
+
+.offer-btn{
+    background:green;
+    color:white;
+}
+
+.delete-btn{
+    background:#e53e3e;
+    color:white;
+}
+</style>
+
+</head>
+<body>
+    
+
+<div class="container">
+
+<h2>My Application Status</h2>
+
+<table>
+<tr>
+    <th>Job</th>
+    <th>Company</th>
+    <th>Status</th>
+    <th>Offer</th>
+    <th>Action</th>
+</tr>
+
+{% if applications %}
+    {% for app in applications %}
+    <tr>
+        <td>{{ app.job_title }}</td>
+        <td>{{ app.company }}</td>
+
+        <td>
+            {% if app.status == "Pending" %}
+                <span class="status-pending">Pending</span>
+            {% elif app.status == "Selected" %}
+                <span class="status-selected">Selected</span>
+            {% elif app.status == "Rejected" %}
+                <span class="status-rejected">Rejected</span>
+            {% elif app.status == "Interview Scheduled" %}
+                <span class="status-interview">Interview Scheduled</span>
+            {% else %}
+                {{ app.status }}
+            {% endif %}
+        </td>
+
+        <td>
+            {% if app.status == "Selected" %}
+                <a href="{{ url_for('offer_letter', app_id=app.id) }}" class="btn offer-btn">
+                    Offer Letter
+                </a>
+            {% else %}
+                —
+            {% endif %}
+        </td>
+
+        <td>
+            {% if app.status == "Pending" or app.status == "Under Review" or app.status == "Rejected" %}
+                <a href="{{ url_for('delete_application', app_id=app.id) }}"
+                   class="btn delete-btn"
+                   onclick="return confirm('Are you sure?')">
+                   Delete
+                </a>
+            {% else %}
+                —
+            {% endif %}
+        </td>
+
+    </tr>
+    {% endfor %}
+{% else %}
+<tr>
+    <td colspan="5">No Applications Found</td>
+</tr>
+{% endif %}
+
+</table>
+
+</div>
+
+</body>
+</html>

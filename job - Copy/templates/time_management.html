@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Time Management for Professionals</title>
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f8;
+      margin: 0;
+      padding: 40px 20px;
+      color: #333;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 25px 20px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: default;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+    }
+
+    .card i {
+      font-size: 40px;
+      margin-bottom: 15px;
+      color: #1abc9c;
+      transition: color 0.3s;
+    }
+
+    .card:hover i {
+      color: #16a085;
+    }
+
+    .card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* Tooltip */
+    .card .tooltip {
+      visibility: hidden;
+      background-color: #2c3e50;
+      color: #fff;
+      text-align: center;
+      border-radius: 6px;
+      padding: 8px;
+      position: absolute;
+      z-index: 1;
+      bottom: 110%;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0;
+      transition: opacity 0.3s;
+      font-size: 0.85rem;
+      width: 200px;
+    }
+
+    .card:hover .tooltip {
+      visibility: visible;
+      opacity: 1;
+    }
+
+    .tooltip::after {
+      content: "";
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+      border-width: 6px;
+      border-style: solid;
+      border-color: #2c3e50 transparent transparent transparent;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Time Management for Professionals</h1>
+
+  <div class="grid">
+    <div class="card">
+      <i class="fas fa-calendar-alt"></i>
+      <h3>Plan Your Day</h3>
+      <p>Create a daily schedule with prioritized tasks to stay organized.</p>
+      <span class="tooltip">Use calendars or planners to allocate specific time blocks for each task.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-hourglass-half"></i>
+      <h3>Prioritize Tasks</h3>
+      <p>Focus on high-impact tasks first and avoid time-consuming distractions.</p>
+      <span class="tooltip">Use methods like Eisenhower Matrix to separate urgent vs important tasks.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-bell"></i>
+      <h3>Set Reminders</h3>
+      <p>Use alarms or notifications to keep deadlines on track.</p>
+      <span class="tooltip">Reminders help prevent procrastination and ensure punctuality.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-stopwatch"></i>
+      <h3>Time Blocking</h3>
+      <p>Allocate dedicated time blocks for focused work without interruptions.</p>
+      <span class="tooltip">This improves concentration and prevents multitasking fatigue.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-check-circle"></i>
+      <h3>Track Progress</h3>
+      <p>Review completed tasks to stay motivated and adjust future plans.</p>
+      <span class="tooltip">Tracking progress helps identify productivity patterns and bottlenecks.</span>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-coffee"></i>
+      <h3>Take Breaks</h3>
+      <p>Schedule short breaks to refresh your mind and maintain efficiency.</p>
+      <span class="tooltip">Use techniques like Pomodoro: work 25 mins, break 5 mins for better focus.</span>
+    </div>
+  </div>
+
+</body>
+</html>

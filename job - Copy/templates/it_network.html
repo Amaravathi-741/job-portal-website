@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IT & Networking Jobs | JobVista</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #198754;
+            color: white;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+        }
+
+        .job-card {
+            background-color: white;
+            padding: 18px;
+            margin-bottom: 16px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.25s;
+        }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .job-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .icon-box {
+            width: 52px;
+            height: 52px;
+            background-color: #198754;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            border-radius: 50%;
+        }
+
+        .job-card h3 {
+            margin: 0;
+            color: #198754;
+        }
+
+        .job-card p {
+            margin: 6px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background-color: #198754;
+            color: white;
+            text-decoration: none;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background-color: #146c43;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>IT & Networking Jobs</h1>
+    <p>Explore latest IT infrastructure & networking opportunities</p>
+</header>
+
+<div class="container">
+
+    <!-- Network Engineer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-network-wired"></i></div>
+            <h3>Network Engineer</h3>
+        </div>
+        <p><strong>Company:</strong> NetSecure Solutions</p>
+        <p><strong>Location:</strong> Chennai</p>
+        <p><strong>Experience:</strong> 1–3 Years</p>
+        <a href="{{ url_for('network') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- System Administrator -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-server"></i></div>
+            <h3>System Administrator</h3>
+        </div>
+        <p><strong>Company:</strong> InfraTech Pvt Ltd</p>
+        <p><strong>Location:</strong> Bangalore</p>
+        <p><strong>Experience:</strong> 0–2 Years</p>
+        <a href="{{ url_for('system') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- IT Support Engineer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-headset"></i></div>
+            <h3>IT Support Engineer</h3>
+        </div>
+        <p><strong>Company:</strong> HelpDesk Global</p>
+        <p><strong>Location:</strong> Hyderabad</p>
+        <p><strong>Experience:</strong> Fresher</p>
+        <a href="{{ url_for('itsupport') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Cyber Security Analyst -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3>Cyber Security Analyst</h3>
+        </div>
+        <p><strong>Company:</strong> CyberShield</p>
+        <p><strong>Location:</strong> Remote</p>
+        <p><strong>Experience:</strong> 1–4 Years</p>
+        <a href="{{ url_for('cyber') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Cloud Engineer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud Engineer</h3>
+        </div>
+        <p><strong>Company:</strong> CloudNova</p>
+        <p><strong>Location:</strong> Remote</p>
+        <p><strong>Experience:</strong> 0–2 Years</p>
+        <a href="{{ url_for('cloud') }}" class="btn">View Details</a>
+    </div>
+
+</div>
+
+</body>
+</html>

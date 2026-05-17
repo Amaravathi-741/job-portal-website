@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Accountant | Finance Jobs</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background:linear-gradient(135deg, #6f42c1, #4c1d95);
+}
+
+.container{
+    width:80%;
+    margin:40px auto;
+    background:#ffffff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1{ color:#ffffff; }
+h2{color:#4c1d95}
+h3{ margin-top:25px; color:#4c1d95; }
+
+ul{ padding-left:20px; }
+
+.badge{
+    display:inline-block;
+    background:#e7f1ff;
+    color:#0b5ed7;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:15px;
+}
+
+/* Button group */
+.btn-group{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+/* Common button */
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 36px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    border-radius:50px;
+    color:#fff;
+    transition:all 0.3s ease;
+}
+
+/* Apply Job */
+.apply-btn{
+    background:linear-gradient(135deg,#0b5ed7,#198754);
+}
+.apply-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+
+/* Back to Jobs */
+.back-btn{
+    background:linear-gradient(135deg,#6c757d,#343a40);
+}
+.back-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="container">
+
+
+<h2>Accountant</h2>
+
+<div class="section">
+<p><strong>Company:</strong> Prime Finance Ltd</p>
+<p><strong>Location:</strong> Chennai</p>
+<p><strong>Experience:</strong> 0 – 2 Years</p>
+<p><strong>Employment Type:</strong> Full-Time</p>
+</div>
+
+<div class="section">
+<h3>Job Summary</h3>
+<p>
+We are seeking a detail-oriented Accountant to manage financial records,
+prepare reports, and ensure compliance with accounting standards.
+</p>
+</div>
+
+<div class="section">
+<h3>Roles & Responsibilities</h3>
+<ul>
+<li>Maintain financial records and ledgers</li>
+<li>Prepare invoices, bills, and statements</li>
+<li>Handle accounts payable and receivable</li>
+<li>Assist with audits and tax filings</li>
+<li>Ensure compliance with financial regulations</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Skills Required</h3>
+<ul>
+<li>Tally / Accounting software knowledge</li>
+<li>Strong numerical and analytical skills</li>
+<li>Attention to detail</li>
+<li>Basic taxation knowledge</li>
+<li>Time management</li>
+</ul>
+</div>
+
+<div class="section">
+<h3>Educational Qualification</h3>
+<p>B.Com / M.Com / CA (Pursuing) or related finance degree</p>
+</div>
+
+<div class="section">
+<h3>Why Join Us?</h3>
+<ul>
+<li>Professional finance environment</li>
+<li>Learning & career growth opportunities</li>
+<li>Stable and secure career path</li>
+</ul>
+</div>
+
+{% if job_data %}
+<div class="btn-group">
+
+    <a href="{{ url_for('apply_job', job_id=job_data['id']) }}" class="btn apply-btn">
+        <i class="fa-solid fa-paper-plane"></i> Apply Job
+    </a>
+
+    <a href="{{ url_for('accountant') }}" class="btn back-btn">
+        <i class="fa-solid fa-arrow-left"></i> Back to Jobs
+    </a>
+
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>

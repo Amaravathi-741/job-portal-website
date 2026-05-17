@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Create Resume</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+body{
+    font-family: Arial;
+    background:#eef2f7;
+}
+.container{
+    width:60%;
+    margin:40px auto;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+button{
+    width:100%;
+    padding:12px;
+    background:#198754;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+button:hover{
+    background:#145c32;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h2><i class="fas fa-file-alt"></i> Resume Writing</h2>
+
+<form method="POST">
+
+<input type="text" name="fullname" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email" required>
+<input type="text" name="phone" placeholder="Phone Number" required>
+<input type="text" name="education" placeholder="Education" required>
+<textarea name="skills" placeholder="Skills"></textarea>
+<textarea name="experience" placeholder="Experience"></textarea>
+
+<button type="submit"><i class="fas fa-eye"></i> Generate Resume Preview</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

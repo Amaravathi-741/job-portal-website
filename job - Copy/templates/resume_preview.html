@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resume Preview</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+<style>
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f6f9;
+}
+.resume-container{
+    width:60%;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.top-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+button{
+    padding:8px 15px;
+    background:#198754;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+button:hover{
+    background:#157347;
+}
+
+.header{
+    text-align:center;
+    border-bottom:2px solid #198754;
+    padding-bottom:10px;
+}
+.header h1{
+    margin:0;
+    color:#198754;
+}
+.section{
+    margin-top:25px;
+}
+.section h3{
+    border-bottom:1px solid #ccc;
+    padding-bottom:5px;
+    color:#333;
+}
+p{
+    line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="resume-container">
+
+<!-- ✅ TOP BUTTONS -->
+<div class="top-buttons">
+
+    <!-- 🔙 Back Button (Flask/Django) -->
+    <a href="resume_writing">
+        <button>⬅ Back to Edit</button>
+    </a>
+
+    <!-- 📄 Download Button -->
+    <button onclick="downloadPDF()">Download PDF</button>
+
+</div>
+
+<!-- ✅ Resume Content -->
+<div id="resumeContent">
+
+<div class="header">
+<h1>{{ fullname }}</h1>
+<p>{{ email }} | {{ phone }}</p>
+</div>
+
+<div class="section">
+<h3>Education</h3>
+<p>{{ education }}</p>
+</div>
+
+<div class="section">
+<h3>Skills</h3>
+<p>{{ skills }}</p>
+</div>
+
+<div class="section">
+<h3>Experience</h3>
+<p>{{ experience }}</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- ✅ SCRIPT -->
+<script>
+function downloadPDF(){
+    const element = document.getElementById("resumeContent");
+
+    html2pdf()
+      .from(element)
+      .save("My_Resume.pdf");
+}
+</script>
+
+</body>
+</html>

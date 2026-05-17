@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Login | JobVista</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #eef2f7, #dbeafe);
+}
+
+/* Card */
+.login-box{
+    width:400px;
+    background:#ffffff;
+    margin:90px auto;
+    padding:35px;
+    border-radius:14px;
+    box-shadow:0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+.login-box h2{
+    text-align:center;
+    color:#1e3a8a;
+    margin-bottom:25px;
+}
+
+/* Input group */
+.input-group{
+    margin-bottom:15px;
+}
+
+.input-group label{
+    font-weight:600;
+    color:#333;
+    margin-bottom:6px;
+    display:block;
+}
+
+.input-group i{
+    color:#1e3a8a;
+    margin-right:6px;
+}
+
+.input-group input,
+.input-group select{
+    width:100%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:14px;
+}
+
+.input-group input:focus,
+.input-group select:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+/* Button */
+.login-btn{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    background: linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.login-btn:hover{
+    background: linear-gradient(135deg,#1e40af,#1e3a8a);
+}
+
+/* Footer */
+.footer{
+    text-align:center;
+    margin-top:15px;
+    font-size:13px;
+    color:#666;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2><i class="fa-solid fa-user-shield"></i> Admin Login</h2>
+
+<form action="{{ url_for('admin_login') }}" method="POST">
+
+    <div class="input-group">
+        <label><i class="fa-solid fa-id-badge"></i> Admin ID</label>
+        <input type="text" name="admin_id" placeholder="Enter Admin ID" required>
+    </div>
+
+    <div class="input-group">
+        <label><i class="fa-solid fa-user"></i> Admin Name</label>
+        <input type="text" name="username" placeholder="Enter Admin Name" required>
+    </div>
+
+    <div class="input-group">
+        <label><i class="fa-solid fa-lock"></i> Password</label>
+        <input type="password" name="password" placeholder="Enter Password" required>
+    </div>
+
+    <div class="input-group">
+        <label><i class="fa-solid fa-shield-halved"></i> Security Question</label>
+        <select name="security_question" required>
+            <option value="">-- Select Security Question --</option>
+            <option>What is your favorite color?</option>
+            <option>What is your first school name?</option>
+            <option>What is your pet name?</option>
+            <option>What is your birth city?</option>
+        </select>
+    </div>
+    <div class="input-group">
+    <label><i class="fa-solid fa-key"></i> Security Answer</label>
+    <input type="text" name="security_answer" placeholder="Enter Security Answer" required>
+</div>
+
+    <button class="login-btn" type="submit">
+        <i class="fa-solid fa-right-to-bracket"></i> Login
+    </button>
+
+</form>
+
+<div class="footer">
+    Admin Access Only • JobVista
+</div>
+
+</div>
+
+</body>
+</html>

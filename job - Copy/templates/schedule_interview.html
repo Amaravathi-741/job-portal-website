@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Schedule Interview</title>
+<style>
+
+/* ===== Body ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef1f5;
+}
+
+/* ===== Main Container ===== */
+.container {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    margin: 60px auto;
+    gap: 30px;
+}
+
+/* ===== Left Panel (Candidate Info) ===== */
+.left-panel {
+    flex: 1;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.left-panel h3 {
+    margin-bottom: 25px;
+    color: #2c3e50;
+}
+
+.detail-box {
+    background: #f8f9fc;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 4px solid #0d6efd;
+}
+
+.detail-box p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* ===== Right Panel (Form) ===== */
+.right-panel {
+    flex: 1.5;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.right-panel h2 {
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* ===== Form Styling ===== */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    display: block;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #dcdcdc;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 3px rgba(13,110,253,0.1);
+}
+
+/* ===== Buttons ===== */
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn-primary {
+    flex: 1;
+    background: #0d6efd;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #0b5ed7;
+}
+
+.btn-secondary {
+    flex: 1;
+    background: #e9ecef;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-secondary:hover {
+    background: #d6d8db;
+}
+
+/* ===== Success Modal ===== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 350px;
+}
+
+.modal-content h3 {
+    margin-bottom: 15px;
+    color: #28a745;
+}
+
+.modal-content button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #0d6efd;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Side (Dynamic from backend) -->
+    <div class="left-panel">
+        <h3>Candidate Details</h3>
+
+        <div class="detail-box">
+            <p><b>Name:</b> {{ application.user_name }}</p>
+            <p><b>Email:</b> {{ application.user_email }}</p>
+        </div>
+
+        <div class="detail-box">
+            <p><b>Job Role:</b> {{ application.job_title }}</p>
+            <p><b>Department:</b> {{ application.department }}</p>
+        </div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-panel">
+        <h2>Schedule Interview</h2>
+
+        <!-- ✅ Backend Connected Form -->
+        <form method="POST">
+
+            <!-- Hidden Application ID -->
+            <input type="hidden" name="application_id" value="{{ application.id }}">
+
+            <div class="form-group">
+                <label>Interview Date</label>
+                <input type="date" name="interview_date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Interview Time</label>
+                <input type="time" name="interview_time" required>
+            </div>
+
+            <div class="form-group">
+                <label>Mode</label>
+                <select name="mode">
+                    <option>Online</option>
+                    <option>Offline</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Meeting Link / Location</label>
+                <input type="text" name="location" required>
+            </div>
+
+            <div class="button-group">
+                <button type="submit" class="btn-primary">Confirm Schedule</button>
+            </div>
+
+        </form>
+    </div>
+
+</div>
+
+<!-- Success Modal Triggered From Flask -->
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <div class="modal" id="successModal" style="display:flex;">
+        <div class="modal-content">
+            <h3>{{ messages[0] }}</h3>
+            <a href="{{ url_for('admin_dashboard') }}">
+    <button type="button">Close</button>
+</a>
+  {% endif %}
+{% endwith %}
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Offer Letter</title>
+<style>
+body{font-family:Arial;background:#f4f6f9}
+.box{
+    width:70%;
+    margin:40px auto;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+<h2>Offer Letter</h2>
+
+<p>Dear {{ app.user }},</p>
+
+<p>
+Congratulations 🎉  
+You are selected for the position of <b>{{ app.job_title }}</b>
+at <b>{{ app.company }}</b>.
+</p>
+
+<p>HR will contact you soon.</p>
+
+<p><b>{{ app.company }} HR</b></p>
+
+<a href="{{ url_for('download_offer', app_id=app.id) }}">
+    <button style="background:green;color:white;padding:8px 15px;border:none;border-radius:6px;">
+        Download Offer Letter
+    </button>
+</a>
+</div>
+
+</body>
+</html>

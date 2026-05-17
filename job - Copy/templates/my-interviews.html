@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Interviews</title>
+<style>
+body{
+    font-family: Arial;
+    background:#f4f6f9;
+}
+
+.container{
+    width:90%;
+    margin:40px auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th, td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+th{
+    background:#0d6efd;
+    color:white;
+}
+
+.status{
+    padding:6px 10px;
+    border-radius:5px;
+    background:#ffc107;
+}
+</style>
+</head>
+
+<body>
+    
+
+<div class="container">
+
+<h2>My Interview Schedule</h2>
+
+<table>
+<tr>
+    <th>Job Title</th>
+    <th>Company</th>
+    <th>Date</th>
+    <th>Time</th>
+    <th>Mode</th>
+</tr>
+
+{% if interviews %}
+    {% for i in interviews %}
+   <tr>
+    <td>{{ i.job_title }}</td>
+    <td>{{ i.company }}</td>
+    <td>{{ i.interview_date }}</td>
+    <td>{{ i.interview_time }}</td>
+    <td>{{ i.mode }}</td>
+</tr>
+    {% endfor %}
+{% else %}
+<tr>
+    <td colspan="5">No Interviews Scheduled Yet</td>
+</tr>
+{% endif %}
+
+</table>
+
+</div>
+
+</body>
+</html>

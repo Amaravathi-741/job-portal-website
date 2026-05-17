@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Preparation Hub</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        
+        .container {
+            width: 85%;
+            margin: auto;
+            overflow: hidden;
+        }
+        
+        nav {
+            background: #34495e;
+            color: #fff;
+        }
+        
+        nav ul {
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+        }
+        
+        nav li {
+            padding: 1rem;
+        }
+        
+        nav a {
+            color: #fff;
+            text-decoration: none;
+        }
+        
+        section {
+            padding: 2rem 0;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        .question-card, .code-challenge {
+            background: #fff;
+            margin: 1rem 0;
+            padding: 1.5rem;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .question-card h3 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        
+        .answer {
+            display: none;
+            padding: 1rem;
+            background: #f9f9f9;
+            margin-top: 1rem;
+            border-left: 3px solid #2c3e50;
+        }
+        
+        button {
+            background: #3498db;
+            color: #fff;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 3px;
+        }
+        
+        button:hover {
+            background: #2980b9;
+        }
+        
+        pre {
+            background: #f4f4f4;
+            padding: 1rem;
+            overflow-x: auto;
+            border-left: 3px solid #3498db;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #2c3e50;
+            color: #fff;
+        }
+        
+        @media(max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Interview Preparation Hub</h1>
+            <p>Your one-stop resource for acing technical interviews</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#behavioral">Behavioral Questions</a></li>
+                <li><a href="#technical">Technical Questions</a></li>
+                <li><a href="#coding">Coding Challenges</a></li>
+                <li><a href="#tips">Interview Tips</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <section id="behavioral">
+            <h2>Behavioral Questions</h2>
+            
+            <div class="question-card">
+                <h3>Tell me about yourself</h3>
+                <p>This is often the first question in an interview. How should you structure your answer?</p>
+                <button onclick="toggleAnswer('answer1')">Show Answer</button>
+                <div id="answer1" class="answer">
+                    <p>Structure your answer with:</p>
+                    <ol>
+                        <li>Brief personal introduction (1-2 sentences)</li>
+                        <li>Educational background (if relevant)</li>
+                        <li>Professional experience (focus on relevant roles)</li>
+                        <li>Key skills and achievements</li>
+                        <li>Why you're interested in this role/company</li>
+                    </ol>
+                    <p>Keep it concise (2-3 minutes) and relevant to the position.</p>
+                </div>
+            </div>
+            
+            <div class="question-card">
+                <h3>Describe a challenge you faced and how you overcame it</h3>
+                <p>What framework should you use to answer behavioral questions?</p>
+                <button onclick="toggleAnswer('answer2')">Show Answer</button>
+                <div id="answer2" class="answer">
+                    <p>Use the STAR method:</p>
+                    <ul>
+                        <li><strong>Situation:</strong> Set the context</li>
+                        <li><strong>Task:</strong> What was your responsibility?</li>
+                        <li><strong>Action:</strong> What specific steps did you take?</li>
+                        <li><strong>Result:</strong> What was the outcome? Quantify if possible.</li>
+                    </ul>
+                    <p>Example: "In my last role as a project manager (Situation), I was tasked with delivering a critical project ahead of schedule (Task). I reorganized the team into agile squads and implemented daily standups (Action), which resulted in delivering the project 2 weeks early with a 15% cost reduction (Result)."</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="technical">
+            <h2>Technical Questions</h2>
+            
+            <div class="question-card">
+                <h3>Explain the difference between == and === in JavaScript</h3>
+                <button onclick="toggleAnswer('answer3')">Show Answer</button>
+                <div id="answer3" class="answer">
+                    <p>In JavaScript:</p>
+                    <ul>
+                        <li><code>==</code> is the abstract equality operator which performs type coercion if the types are different before comparing.</li>
+                        <li><code>===</code> is the strict equality operator which does not perform type coercion and returns false if the types are different.</li>
+                    </ul>
+                    <p>Examples:</p>
+                    <pre>
+console.log(5 == "5");    // true (type coercion)
+console.log(5 === "5");   // false (different types)
+console.log(null == undefined);  // true
+console.log(null === undefined); // false</pre>
+                </div>
+            </div>
+            
+            <div class="question-card">
+                <h3>What is Big O notation and why is it important?</h3>
+                <button onclick="toggleAnswer('answer4')">Show Answer</button>
+                <div id="answer4" class="answer">
+                    <p>Big O notation is used to describe the performance or complexity of an algorithm. It describes the worst-case scenario of how long an algorithm takes to run or how much space it uses relative to the input size.</p>
+                    <p>Common Big O complexities:</p>
+                    <ul>
+                        <li>O(1) - Constant time (best)</li>
+                        <li>O(log n) - Logarithmic time</li>
+                        <li>O(n) - Linear time</li>
+                        <li>O(n log n) - Linearithmic time</li>
+                        <li>O(n²) - Quadratic time</li>
+                        <li>O(2^n) - Exponential time (worst)</li>
+                    </ul>
+                    <p>Understanding Big O helps developers choose the most efficient algorithms and data structures for their applications.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="coding">
+            <h2>Coding Challenges</h2>
+            
+            <div class="code-challenge">
+                <h3>Reverse a String</h3>
+                <p>Write a function that reverses a string without using built-in reverse methods.</p>
+                <button onclick="toggleAnswer('answer5')">Show Solution</button>
+                <div id="answer5" class="answer">
+                    <p>JavaScript solution:</p>
+                    <pre>
+function reverseString(str) {
+    let reversed = '';
+    for (let char of str) {
+        reversed = char + reversed;
+    }
+    return reversed;
+}
+
+// Or using array methods
+function reverseString(str) {
+    return str.split('').reduce((rev, char) => char + rev, '');
+}</pre>
+                    <p>Time complexity: O(n) where n is the length of the string</p>
+                </div>
+            </div>
+            
+            <div class="code-challenge">
+                <h3>Find the Missing Number</h3>
+                <p>Given an array containing n distinct numbers taken from 0, 1, 2, ..., n, find the one that is missing.</p>
+                <button onclick="toggleAnswer('answer6')">Show Solution</button>
+                <div id="answer6" class="answer">
+                    <p>Optimal solution using Gauss' formula:</p>
+                    <pre>
+function missingNumber(nums) {
+    const expectedSum = nums.length * (nums.length + 1) / 2;
+    const actualSum = nums.reduce((sum, num) => sum + num, 0);
+    return expectedSum - actualSum;
+}</pre>
+                    <p>Alternative solution using bit manipulation (XOR):</p>
+                    <pre>
+function missingNumber(nums) {
+    let missing = nums.length;
+    for (let i = 0; i < nums.length; i++) {
+        missing ^= i ^ nums[i];
+    }
+    return missing;
+}</pre>
+                    <p>Both solutions have O(n) time complexity and O(1) space complexity.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="tips">
+            <h2>Interview Tips</h2>
+            <div class="question-card">
+                <h3>General Interview Advice</h3>
+                <ul>
+                    <li>Research the company thoroughly before the interview</li>
+                    <li>Prepare 2-3 thoughtful questions to ask the interviewer</li>
+                    <li>Dress appropriately for the company culture</li>
+                    <li>Arrive 10-15 minutes early (or log in early for virtual interviews)</li>
+                    <li>Bring copies of your resume and any other requested materials</li>
+                </ul>
+            </div>
+            
+            <div class="question-card">
+                <h3>Technical Interview Tips</h3>
+                <ul>
+                    <li>Clarify the problem before jumping to solutions</li>
+                    <li>Think out loud - interviewers want to understand your thought process</li>
+                    <li>Start with a brute force solution, then optimize</li>
+                    <li>Write clean, readable code with good variable names</li>
+                    <li>Test your code with different edge cases</li>
+                    <li>Know the time and space complexity of your solution</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <p>Interview Preparation Hub &copy; 2023</p>
+    </footer>
+    
+    <script>
+    // ✅ Toggle answers
+    function toggleAnswer(id) {
+        const answer = document.getElementById(id);
+        if (!answer) return;
+        answer.style.display = answer.style.display === "block" ? "none" : "block";
+    }
+
+    const articles = [
+        { title: "10 Common Interview Mistakes", excerpt: "Avoid these common interview mistakes." },
+        { title: "Perfect Resume Guide", excerpt: "How to tailor your resume." },
+        { title: "How to Build Confidence Before Interviews", excerpt: "Practical steps to stay calm and confident." },
+        { title: "Top 5 Skills Employers Look For", excerpt: "Learn what recruiters value most." },
+        { title: "Remote Job Interview Tips", excerpt: "Ace your virtual interviews easily." }
+    ];
+
+    const popularTips = [
+        { title: "STAR Interview Technique", excerpt: "Structure your answers properly." },
+        { title: "How to Ask for a Raise", excerpt: "Salary negotiation tips." },
+        { title: "Time Management for Professionals", excerpt: "Boost productivity at work." },
+        { title: "Improving Workplace Communication", excerpt: "Build strong professional relationships." }
+    ];
+
+    function displayArticles() {
+        const grid = document.getElementById('articlesGrid');
+        if (!grid) return;  // ✅ prevents error if element doesn't exist
+        articles.forEach(article => {
+            const div = document.createElement('div');
+            div.className = "article-card";
+            div.style.cursor = "pointer";
+            div.innerHTML = `
+                <h3><i class="fas fa-briefcase"></i> ${article.title}</h3>
+                <p>${article.excerpt}</p>
+            `;
+            div.onclick = function() { alert("Opening article: " + article.title); };
+            grid.appendChild(div);
+        });
+    }
+
+    function displayPopularTips() {
+        const list = document.getElementById('tipsList');
+        if (!list) return; // ✅ prevents error if element doesn't exist
+        popularTips.forEach((tip, index) => {
+            const div = document.createElement('div');
+            div.className = "tip-item";
+            div.style.cursor = "pointer";
+            div.innerHTML = `
+                <h3><i class="fas fa-lightbulb"></i> ${index+1}. ${tip.title}</h3>
+                <p>${tip.excerpt}</p>
+            `;
+            div.onclick = function() { alert("Opening tip: " + tip.title); };
+            list.appendChild(div);
+        });
+    }
+
+    document.addEventListener("DOMContentLoaded", function() {
+        displayArticles();
+        displayPopularTips();
+
+        const categories = document.querySelectorAll(".category-card");
+        categories.forEach(card => {
+            if (!card) return;
+            card.style.cursor = "pointer";
+            card.onclick = function(){ alert("Opening category: " + card.querySelector("h3").innerText); };
+        });
+
+        const subscribeBtn = document.querySelector(".newsletter button");
+        const emailInput = document.querySelector(".newsletter input");
+        if (subscribeBtn && emailInput) {
+            subscribeBtn.addEventListener("click", function(){
+                if(emailInput.value === ""){
+                    alert("Please enter your email address.");
+                } else {
+                    alert("Thank you for subscribing! 🎉 You will receive weekly career tips.");
+                    emailInput.value = "";
+                }
+            });
+        }
+    });
+    </script>
+</body>
+</html>

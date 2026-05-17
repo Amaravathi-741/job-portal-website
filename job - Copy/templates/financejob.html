@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Finance Jobs | JobVista</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #f3f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #6f42c1, #4c1d95);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            margin: 25px auto;
+        }
+
+        .job-card {
+            background-color: white;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            transition: transform 0.25s;
+        }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .job-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .icon-box {
+            width: 55px;
+            height: 55px;
+            background-color: #6f42c1;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            border-radius: 50%;
+        }
+
+        .job-card h3 {
+            margin: 0;
+            color: #6f42c1;
+        }
+
+        .job-card p {
+            margin: 6px 0;
+            color: #333;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 12px;
+            padding: 9px 18px;
+            background-color: #6f42c1;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            background-color: #59339d;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #ede9fe;
+            color: #4c1d95;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            margin-bottom: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Finance & Accounting Jobs</h1>
+    <p>Build your career in finance, banking & taxation</p>
+</header>
+
+<div class="container">
+
+    <!-- Accountant -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+            <div>
+                <span class="tag">Accounting</span>
+                <h3>Accountant</h3>
+            </div>
+        </div>
+        <p><strong>Company:</strong> Prime Finance Ltd</p>
+        <p><strong>Location:</strong> Chennai</p>
+        <p><strong>Experience:</strong> 0–2 Years</p>
+        <a href="{{ url_for('accountant') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Financial Analyst -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-chart-pie"></i></div>
+            <div>
+                <span class="tag">Analysis</span>
+                <h3>Financial Analyst</h3>
+            </div>
+        </div>
+        <p><strong>Company:</strong> Growth Capital</p>
+        <p><strong>Location:</strong> Bangalore</p>
+        <p><strong>Experience:</strong> 1–4 Years</p>
+        <a href="{{ url_for('financial_analyst') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Banking Executive -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-building-columns"></i></div>
+            <div>
+                <span class="tag">Banking</span>
+                <h3>Banking Executive</h3>
+            </div>
+        </div>
+        <p><strong>Company:</strong> National Bank Group</p>
+        <p><strong>Location:</strong> Mumbai</p>
+        <p><strong>Experience:</strong> Fresher</p>
+        <a href="{{ url_for('banking_executive') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Accounts Executive -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-calculator"></i></div>
+            <div>
+                <span class="tag">Accounts</span>
+                <h3>Accounts Executive</h3>
+            </div>
+        </div>
+        <p><strong>Company:</strong> SmartBooks Pvt Ltd</p>
+        <p><strong>Location:</strong> Coimbatore</p>
+        <p><strong>Experience:</strong> 0–3 Years</p>
+        <a href="{{ url_for('accounts_executive') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Tax Consultant -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-scale-balanced"></i></div>
+            <div>
+                <span class="tag">Taxation</span>
+                <h3>Tax Consultant</h3>
+            </div>
+        </div>
+        <p><strong>Company:</strong> LegalTax Advisors</p>
+        <p><strong>Location:</strong> Remote</p>
+        <p><strong>Experience:</strong> 1–5 Years</p>
+        <a href="{{ url_for('tax_consultant') }}" class="btn">View Details</a>
+    </div>
+
+</div>
+
+</body>
+</html>

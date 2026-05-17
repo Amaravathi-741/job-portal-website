@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Design Jobs | JobVista</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #fff7ed;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ec4899, #8b5cf6);
+            color: white;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .job-card {
+            background-color: #ffffff;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 18px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-left: 6px solid #ec4899;
+        }
+
+        .job-card:hover {
+            transform: translateY(-6px) scale(1.01);
+            box-shadow: 0 16px 30px rgba(0,0,0,0.12);
+        }
+
+        .job-header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .icon-box {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, #f472b6, #a78bfa);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            border-radius: 16px;
+        }
+
+        .job-card h3 {
+            margin: 0;
+            color: #7c3aed;
+        }
+
+        .job-card p {
+            margin: 7px 0;
+            color: #374151;
+            font-size: 14px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 14px;
+            padding: 10px 22px;
+            background: linear-gradient(90deg, #ec4899, #8b5cf6);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #db2777, #7c3aed);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Design & Creative Jobs</h1>
+    <p>Shape experiences, visuals & digital creativity</p>
+</header>
+
+<div class="container">
+
+    <!-- UI/UX Designer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>UI/UX Designer</h3>
+        </div>
+        <p><strong>Company:</strong> Creative Labs</p>
+        <p><strong>Location:</strong> Bangalore</p>
+        <p><strong>Experience:</strong> 1–4 Years</p>
+        <a href="{{ url_for('uiux_designer') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Graphic Designer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3>Graphic Designer</h3>
+        </div>
+        <p><strong>Company:</strong> BrandCraft Studio</p>
+        <p><strong>Location:</strong> Chennai</p>
+        <p><strong>Experience:</strong> 0–3 Years</p>
+        <a href="{{ url_for('graphic_designer') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Product Designer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-cube"></i></div>
+            <h3>Product Designer</h3>
+        </div>
+        <p><strong>Company:</strong> InnovateTech</p>
+        <p><strong>Location:</strong> Remote</p>
+        <p><strong>Experience:</strong> 2–5 Years</p>
+        <a href="{{ url_for('product_designer') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Visual Designer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-eye"></i></div>
+            <h3>Visual Designer</h3>
+        </div>
+        <p><strong>Company:</strong> PixelWorks</p>
+        <p><strong>Location:</strong> Hyderabad</p>
+        <p><strong>Experience:</strong> 1–3 Years</p>
+        <a href="{{ url_for('visual_designer') }}" class="btn">View Details</a>
+    </div>
+
+    <!-- Interaction Designer -->
+    <div class="job-card">
+        <div class="job-header">
+            <div class="icon-box"><i class="fa-solid fa-hand-pointer"></i></div>
+            <h3>Interaction Designer</h3>
+        </div>
+        <p><strong>Company:</strong> UXFlow</p>
+        <p><strong>Location:</strong> Remote / Onsite</p>
+        <p><strong>Experience:</strong> 2–4 Years</p>
+        <a href="{{ url_for('interactive_designer') }}" class="btn">View Details</a>
+    </div>
+
+</div>
+
+</body>
+</html>

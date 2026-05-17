@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Animator | Job Details</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:linear-gradient(135deg,#ec4899, #f97316);
+    margin:0;
+}
+.container{
+    width:80%;
+    margin:40px auto;
+    background:#ffffff;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1{ color:#181717; }
+h3{ margin-top:25px; color:#333; }
+
+ul{ padding-left:20px; }
+
+.badge{
+    display:inline-block;
+    background:#e7f1ff;
+    color:#0b5ed7;
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    margin-bottom:15px;
+}
+
+/* Button group */
+.btn-group{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+/* Common button */
+.btn{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:14px 36px;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    border-radius:50px;
+    color:#fff;
+    transition:all 0.3s ease;
+}
+
+/* Apply Job */
+.apply-btn{
+    background:linear-gradient(135deg,#0b5ed7,#198754);
+}
+.apply-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+
+/* Back to Jobs */
+.back-btn{
+    background:linear-gradient(135deg,#6c757d,#343a40);
+}
+.back-btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Animator</h2>
+
+<div class="section">
+    <p><strong>Category:</strong> Media & Entertainment</p>
+    <p><strong>Company:</strong> MotionCraft Studios</p>
+    <p><strong>Location:</strong> Bangalore / Remote</p>
+    <p><strong>Experience:</strong> 0 – 3 Years</p>
+    <p><strong>Employment Type:</strong> Full-Time</p>
+</div>
+
+<div class="section">
+<h3>Job Description</h3>
+<p>
+Create engaging 2D/3D animations for videos, ads, games, and digital platforms.
+</p>
+</div>
+
+<div class="section">
+<h3>Roles & Responsibilities</h3>
+<ul>
+<li>Create animations and motion graphics</li>
+<li>Collaborate with designers and editors</li>
+<li>Improve animation quality based on feedback</li>
+<li>Meet project deadlines</li>
+</ul>
+</div>
+
+<div class="section">
+<h3> Skills Required</h3>
+<ul>
+<li>After Effects / Blender / Maya</li>
+<li>Creativity & storytelling</li>
+<li>Basic design principles</li>
+<li>Attention to detail</li>
+</ul>
+</div>
+
+<div class="section">
+<h3> Qualification</h3>
+<p>Any degree or animation certification</p>
+</div>
+
+{% if job_data %}
+<div class="btn-group">
+
+    <a href="{{ url_for('apply_job', job_id=job_data['id']) }}" class="btn apply-btn">
+        <i class="fa-solid fa-paper-plane"></i> Apply Job
+    </a>
+
+    <a href="{{ url_for('animation') }}" class="btn back-btn">
+        <i class="fa-solid fa-arrow-left"></i> Back to Jobs
+    </a>
+
+</div>
+{% endif %}
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Edit Job</title>
+<style>
+body { font-family: Arial; background:#f4f6f9; }
+.container { padding:20px; max-width:500px; margin:auto; background:white; border-radius:10px; margin-top:50px; }
+input, select { width:100%; padding:10px; margin-bottom:15px; border-radius:6px; border:1px solid #ccc; }
+button { padding:10px 20px; border:none; background:#0d6efd; color:white; border-radius:6px; cursor:pointer; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Edit Job - {{ job.title }}</h1>
+<form method="POST">
+    <label>Title</label>
+    <input type="text" name="title" value="{{ job.title }}" required>
+    <label>Company</label>
+    <input type="text" name="company" value="{{ job.company }}" required>
+    <label>Location</label>
+    <input type="text" name="location" value="{{ job.location }}" required>
+    <label>Status</label>
+    <select name="status">
+        <option value="Active" {% if job.status=="Active" %}selected{% endif %}>Active</option>
+        <option value="Closed" {% if job.status=="Closed" %}selected{% endif %}>Closed</option>
+    </select>
+    <button type="submit">Update Job</button>
+</form>
+</div>
+</body>
+</html>

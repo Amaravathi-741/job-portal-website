@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Career Guide — Interview Prep, Resume, Networking & More</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    :root{
+      --primary:#0f4c75;
+      --accent:#3282b8;
+      --bg:#f7f9fb;
+      --card:#ffffff;
+      --muted:#555;
+      --maxw:1100px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      color:#222;
+      background:var(--bg);
+      display:flex;
+      min-height:100vh;
+    }
+
+    /* Sidebar */
+    nav{
+      width:260px;
+      background:linear-gradient(180deg,var(--primary),var(--accent));
+      color:#fff;
+      padding:20px 14px;
+      position:sticky;
+      top:0;
+      height:100vh;
+    }
+    nav .brand{font-weight:700;margin-bottom:18px;text-align:center}
+    nav ul{list-style:none;padding:0;margin:8px 0}
+    nav li{margin:8px 0}
+    nav a{
+      display:flex;gap:10px;align-items:center;
+      color:rgba(255,255,255,0.95);
+      text-decoration:none;padding:10px;border-radius:8px;
+    }
+    nav a:hover{background:rgba(255,255,255,0.08)}
+    nav i{width:20px;text-align:center}
+
+    /* Top bar for small screens */
+    .topbar{
+      display:none;
+      width:100%;
+      background:linear-gradient(90deg,var(--primary),var(--accent));
+      color:#fff;
+      padding:12px;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .topbar button{background:transparent;border:1px solid rgba(255,255,255,0.2);color:#fff;padding:8px 10px;border-radius:8px;cursor:pointer}
+
+    /* Content */
+    .content{
+      flex:1;
+      padding:28px;
+      max-width:var(--maxw);
+      margin:0 auto;
+    }
+    header{
+      margin-bottom:18px;
+    }
+    header h1{margin:0;color:var(--primary);font-size:1.45rem}
+    header p{margin:8px 0 0;color:var(--muted)}
+
+    section{
+      background:var(--card);
+      padding:18px;
+      border-radius:10px;
+      margin-bottom:22px;
+      box-shadow:0 8px 20px rgba(15,76,117,0.05);
+    }
+    section h2{
+      margin:0 0 10px;color:var(--primary);display:flex;gap:10px;align-items:center;font-size:1.15rem;
+    }
+    .lead{color:var(--muted);margin-bottom:12px}
+    .point{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      padding:10px;
+      border-left:4px solid var(--accent);
+      background:#f5fbff;
+      border-radius:8px;
+      margin-bottom:10px;
+    }
+    .point i{color:var(--primary);font-size:18px;margin-top:4px;flex-shrink:0}
+    .point .txt{color:#333}
+
+    /* CTA/download */
+    .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;color:#fff;background:var(--primary);font-weight:600}
+    .btn.alt{background:#fff;color:var(--primary);border:1px solid rgba(15,76,117,0.12)}
+
+    footer{margin-top:10px;text-align:center;color:var(--muted);font-size:0.9rem;padding-bottom:24px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      nav{display:none}
+      .topbar{display:flex}
+      body{flex-direction:column}
+      .content{padding:16px}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sidebar (desktop) -->
+  <nav aria-label="Career sections">
+    <div class="brand">Career Guide</div>
+    <ul>
+      <li><a href="#interview"><i class="fa-solid fa-briefcase"></i> Interview Prep</a></li>
+      <li><a href="#resume"><i class="fa-solid fa-file-lines"></i> Resume Writing</a></li>
+      <li><a href="#networking"><i class="fa-solid fa-user-group"></i> Networking</a></li>
+    </ul>
+  </nav>
+
+  <!-- Topbar (mobile) -->
+  <div class="topbar" id="topbar" role="banner" style="display:none">
+    <div style="font-weight:700">Career Guide</div>
+    <button id="openMenu" aria-expanded="false">Sections ▾</button>
+  </div>
+
+  <main class="content">
+    <header>
+      <h1>Career Guide — Practical Tips for Professionals</h1>
+      <p class="lead">Quick, actionable advice across interview prep, resumes, networking, growth, balance, and communication.</p>
+    </header>
+
+    <!-- Section: Interview Prep -->
+    <section id="interview" aria-labelledby="interview-heading">
+      <h2 id="interview-heading"><i class="fa-solid fa-microphone"></i> Interview Prep</h2>
+      <p class="lead">How to prepare and present your best self in interviews.</p>
+
+      <div class="point"><i class="fa-solid fa-magnifying-glass"></i><div class="txt"><strong>Research the employer</strong><div style="color:var(--muted)">Know the company's mission, products, and one recent update to mention.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-clock"></i><div class="txt"><strong>Time & tech check</strong><div style="color:var(--muted)">Arrive early; for remote interviews test camera, mic, internet 10 mins prior.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-brain"></i><div class="txt"><strong>Practice STAR answers</strong><div style="color:var(--muted)">Structure responses: Situation, Task, Action, Result — concise and metric-focused.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-question"></i><div class="txt"><strong>Prepare smart questions</strong><div style="color:var(--muted)">Ask about success metrics, team structure or what first 90 days look like.</div></div></div>
+
+      <div class="row">
+        <a class="btn" href="#resume">Prepare Your Resume</a>
+        <a class="btn alt" href="#networking">Follow-up & Networking</a>
+      </div>
+    </section>
+
+    <!-- Section: Resume Writing -->
+    <section id="resume" aria-labelledby="resume-heading">
+      <h2 id="resume-heading"><i class="fa-solid fa-file-pen"></i> Resume Writing</h2>
+      <p class="lead">Make your resume clear, concise, and tailored to the job.</p>
+
+      <div class="point"><i class="fa-solid fa-id-card"></i><div class="txt"><strong>Header & contact</strong><div style="color:var(--muted)">Name, phone, email, city, LinkedIn/portfolio URL — no full address needed.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-pencil"></i><div class="txt"><strong>Strong summary</strong><div style="color:var(--muted)">2–3 lines summarizing experience + top skills tailored to the role.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-briefcase"></i><div class="txt"><strong>Experience with impact</strong><div style="color:var(--muted)">Use bullets with metrics: “Reduced X by Y%” — not just duties.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-keyboard"></i><div class="txt"><strong>Keywords & skills</strong><div style="color:var(--muted)">Match job description keywords; include technical tools and soft skills.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-spell-check"></i><div class="txt"><strong>Proofread & format</strong><div style="color:var(--muted)">Consistent fonts, spacing, and tenses. One page for <10 years experience recommended.</div></div></div>
+
+      <div class="row">
+        <a class="btn" href="#" onclick="alert('Download feature: implement server-side to generate PDF')">Download Template</a>
+        <a class="btn alt" href="#communication">Communication Tips</a>
+      </div>
+    </section>
+
+    <!-- Section: Networking -->
+    <section id="networking" aria-labelledby="networking-heading">
+      <h2 id="networking-heading"><i class="fa-solid fa-network-wired"></i> Networking</h2>
+      <p class="lead">Build meaningful professional relationships — quality beats quantity.</p>
+
+      <div class="point"><i class="fa-solid fa-user-plus"></i><div class="txt"><strong>Personalize outreach</strong><div style="color:var(--muted)">Always include why you’re connecting and a short context.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-hand-holding-heart"></i><div class="txt"><strong>Give before you ask</strong><div style="color:var(--muted)">Share an article, give an intro, or offer a helpful tip first.</div></div></div>
+
+      <div class="point"><i class="fa-brands fa-linkedin"></i><div class="txt"><strong>Use LinkedIn strategically</strong><div style="color:var(--muted)">Follow companies, comment thoughtfully, and maintain connections over time.</div></div></div>
+
+      <div class="point"><i class="fa-solid fa-envelope-open-text"></i><div class="txt"><strong>Follow-up politely</strong><div style="color:var(--muted)">Short thank-you notes after meetings keep you on people's radar.</div></div></div>
+
+      <div class="row">
+        <a class="btn" href="#growth">Find Mentors</a>
+        <a class="btn alt" href="#interview">Interview Prep</a>
+      </div>
+    </section>
+<footer>
+      © <span id="yr"></span> SmartJobs — Career Guide
+    </footer>
+  </main>
+
+  <script>
+    // mobile menu: toggle simple in-page nav list (only if nav hidden)
+    const topbar = document.getElementById('topbar');
+    const openMenu = document.getElementById('openMenu');
+    if(window.innerWidth <= 900){
+      topbar.style.display = 'flex';
+      openMenu.addEventListener('click', ()=> {
+        const navList = document.createElement('div');
+        navList.style.position = 'fixed';
+        navList.style.left = '10px';
+        navList.style.right = '10px';
+        navList.style.top = '60px';
+        navList.style.background = '#fff';
+        navList.style.borderRadius = '8px';
+        navList.style.boxShadow = '0 8px 30px rgba(0,0,0,0.12)';
+        navList.style.padding = '12px';
+        navList.innerHTML = `
+          <a href="#interview" style="display:block;padding:8px">Interview Prep</a>
+          <a href="#resume" style="display:block;padding:8px">Resume Writing</a>
+          <a href="#networking" style="display:block;padding:8px">Networking</a>
+          <a href="#growth" style="display:block;padding:8px">Career Growth</a>
+          <a href="#balance" style="display:block;padding:8px">Work–Life Balance</a>
+          <a href="#communication" style="display:block;padding:8px">Communication</a>
+          <div style="text-align:right;margin-top:8px"><button id="closeMenu" style="padding:8px 10px;border-radius:6px;border:1px solid #ddd;background:#f6f6f6">Close</button></div>
+        `;
+        document.body.appendChild(navList);
+        document.getElementById('closeMenu').addEventListener('click', ()=> navList.remove());
+        // remove if user clicks a link
+        navList.querySelectorAll('a').forEach(a => a.addEventListener('click', ()=> navList.remove()));
+      });
+    }
+
+    // set year in footer
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
